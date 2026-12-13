@@ -1,0 +1,25 @@
+{
+  "name": "Cadence — Habit Tracker",
+  "short_name": "Cadence",
+  "description": "Calm, minimalist habit tracker with daily focus, weekly matrix, and monthly goal overviews.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F8FAFC",
+  "theme_color": "#0F172A",
+  "icons": [
+    {
+      "src": "pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
